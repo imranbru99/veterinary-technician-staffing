@@ -249,5 +249,7 @@ Staff: recruiter-facing records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
